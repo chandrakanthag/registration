@@ -1,0 +1,11 @@
+
+<h2>Verify OTP</h2>
+
+{% for msg in get_flashed_messages() %}
+<p style="color:red;">{{ msg }}</p>
+{% endfor %}
+
+<form method="POST">
+    <input name="otp" placeholder="Enter OTP" required>
+    <button type="submit">Verify</button>
+</form>
