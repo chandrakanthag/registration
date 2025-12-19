@@ -49,23 +49,6 @@ SQLite
 
 HTML / CSS
 
-📂 Project Structure
-├── app.py
-├── models.py
-├── templates/
-│   ├── login.html
-│   ├── register.html
-│   └── verify_otp.html
-├── static/
-├── users.db
-└── .env
-
-⚙️ Setup & Installation
-git clone https://github.com/your-username/flask-authentication-system.git
-cd flask-authentication-system
-pip install -r requirements.txt
-python app.py
-
 🌐 Usage
 
 Open browser and go to: http://127.0.0.1:5000/
