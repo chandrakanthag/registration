@@ -27,8 +27,6 @@ Username Enumeration – Prevents user existence disclosure
 
 SQL Injection – Uses parameterized queries via ORM
 
-Password Spraying – Account lockout & rate limiting concepts
-
 Two-Factor Authentication (2FA) – OTP-based verification
 
 Password Hashing – Secure password storage using hashing algorithms
@@ -41,17 +39,15 @@ Flask
 
 Flask-Login
 
-Flask-SQLAlchemy
+Postgresql
 
 Werkzeug Security
-
-SQLite
 
 HTML / CSS
 
 🌐 Usage
 
-Open browser and go to: http://127.0.0.1:5000/
+Open browser and go to: https://h6uskujbte.execute-api.us-east-1.amazonaws.com/dev
 
 Register a new account
 
